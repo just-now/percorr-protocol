@@ -3,7 +3,7 @@
 ### Ubuntu 22.04+ install deps
 
 ```
-$ sudo apt install libuv1-dev gcc make sqlite3 graphviz python3-tk
+$ sudo apt install libuv1-dev gcc make sqlite3 graphviz python3-tk python3-venv libc6-dev
 ```
 
 ### Build & run local test
